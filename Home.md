@@ -1,10 +1,10 @@
 # Bring Your Own Device
 
-## Project purpose:
+## Project purpose
 
 Define the policy for students working on their own devices in place of traditional desktop computer facilities installed and maintained by RuG.
 
-## Description:
+## Description
 
 It is difficult to imagine modern education without heavy usage of computers. They are now used in all disciplines, from simple document editing to running complex computational tasks in high-performance computing centers. Computers are an inherent part of the education process, and students are actively using them not only in dedicated computer labs, but also outside of them: during tutorials, in lecture rooms, in study landscapes, at home, etc. Most students (recent studies show more than 95%) are using their own laptops during university education. However, the current organization of the university environment neither accounts for the modern patterns of computer usage nor provides adequate support for students bringing their own devices. 
 
